@@ -7,7 +7,7 @@ int main()
 {
     double a, b;
     char op;
-    cout << "Simple Calculator" << endl;
+    cout << "Simple Calculator (+ - * / %)" << endl;
     cout << "Enter: number operator number (e.g. 4 + 5): ";
     cin >> a >> op >> b;
 
@@ -15,7 +15,7 @@ int main()
     else if (op == '-') cout << "Result: " << a - b << endl;
     else if (op == '*') cout << "Result: " << a * b << endl;
     else if (op == '/') { if (b == 0) cout << "Error: division by zero!" << endl; else cout << "Result: " << a / b << endl; }
-    else cout << "Unknown operator" << endl;
+    else if (op == '%') cout << "Result: " << a * b / 100 << endl; else cout << "Unknown operator" << endl;
 
     return 0;
 }
