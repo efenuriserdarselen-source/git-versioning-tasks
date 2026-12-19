@@ -14,7 +14,7 @@ int main()
     if (op == '+') cout << "Result: " << a + b << endl;
     else if (op == '-') cout << "Result: " << a - b << endl;
     else if (op == '*') cout << "Result: " << a * b << endl;
-    else if (op == '/') cout << "Result: " << a / b << endl;
+    else if (op == '/') { if (b == 0) cout << "Error: division by zero!" << endl; else cout << "Result: " << a / b << endl; }
     else cout << "Unknown operator" << endl;
 
     return 0;
